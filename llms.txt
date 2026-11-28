@@ -1,0 +1,26 @@
+# Verifica tu vivienda sobria · Check a sober living home (Arizona)
+
+> A free, ad-free, zero-tracking one-page tool in Spanish and English for people in Arizona who are offered a sober living home or treatment, or who want to check one. It writes no legal or medical advice. It lists red flags that AHCCCS (Arizona's Medicaid agency) names, how to check a license on the official lookups, and official numbers to report or get help. Every number and link was read on the official page on 2026-11-28. In an emergency, call 911.
+
+## What it is
+- Red flags: free rent or travel, incentives, being paid to enroll, requests for your AHCCCS ID or to change your plan, being moved between homes (our addition, labeled), no ADHS license.
+- How to check: AHCCCS provider directory, AHCCCS suspension list, ADHS AZ Care Check (has a Sober Living Homes filter), professional license boards.
+- Official help: AHCCCS OIG 602-417-4045, Arizona Attorney General Medicaid Fraud Control Unit, ADHS complaint form, 988, SAMHSA 1-800-662-4357, FindTreatment.gov, Arizona crisis line 1-844-534-4673.
+- For tribal community members: the numbers on AHCCCS's Tribal Resources page (IHS, urban Indian health programs, TRBHAs).
+
+## Key links
+- Page: https://brianallengit.github.io/verifica-vivienda-sobria-az/
+- English view: https://brianallengit.github.io/verifica-vivienda-sobria-az/?lang=en
+
+## Sources
+- AHCCCS Sober Living Fraud Response: https://azahcccs.gov/soberlivingfraud
+- AHCCCS 4 Steps to Review Provider Credibility (PDF): https://azahcccs.gov/Fraud/Downloads/4StepsToReviewProviderCredibility.pdf
+- AHCCCS Tribal Resources: https://azahcccs.gov/TribalResources
+- AHCCCS Report Fraud: https://azahcccs.gov/Fraud/ReportFraud/
+- AHCCCS Provider Suspensions: https://azahcccs.gov/Fraud/Providers/actions.html
+- AHCCCS Online Provider Directory: https://ahcccsproviderdirectory.az-apep.gov/OPD
+- ADHS AZ Care Check: https://azcarecheck.azdhs.gov/s/
+- ADHS Bureau of Behavioral Health Facilities Licensing: https://www.azdhs.gov/licensing/bbhl-facilities/index.php
+- Arizona Attorney General Medicaid Fraud Control Unit complaint: https://www.azag.gov/complaints/mfcu
+- SAMHSA helplines: https://www.samhsa.gov/find-help/helplines
+- FindTreatment.gov: https://findtreatment.gov/

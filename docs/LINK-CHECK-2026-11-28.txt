@@ -1,0 +1,15 @@
+PASS 200 https://ahcccsproviderdirectory.az-apep.gov/OPD -> https://ahcccsproviderdirectory.az-apep.gov/OPD/landing.action?request_locale=en
+PASS 200 https://app3.azdhs.gov/PROD-AZHSComplaint-UI -> https://app3.azdhs.gov/PROD-AZHSComplaint-UI
+PASS 200 https://azahcccs.gov/Fraud/Downloads/4StepsToReviewProviderCredibility.pdf -> https://azahcccs.gov/Fraud/Downloads/4StepsToReviewProviderCredibility.pdf
+PASS 200 https://azahcccs.gov/Fraud/Providers/actions.html -> https://azahcccs.gov/Fraud/Providers/actions.html
+PASS 200 https://azahcccs.gov/Fraud/ReportFraud/ -> https://azahcccs.gov/Fraud/ReportFraud/
+PASS 200 https://azahcccs.gov/Members/ProgramsAndCoveredServices/ProviderListings/ -> https://azahcccs.gov/Members/ProgramsAndCoveredServices/ProviderListings/
+PASS 200 https://azahcccs.gov/soberlivingfraud -> https://azahcccs.gov/soberlivingfraud
+PASS 200 https://azahcccs.gov/TribalResources -> https://azahcccs.gov/TribalResources
+PASS 200 https://azcarecheck.azdhs.gov/s/ -> https://azcarecheck.azdhs.gov/s/
+PASS 200 https://findtreatment.gov/ -> https://findtreatment.gov/
+PASS 200 https://findtreatment.gov/es -> https://findtreatment.gov/es
+PASS 200 https://servicenow.azahcccs.gov/gsp?id=sc_cat_item_gsp_fraud&sys_id=2a04db39db9d76501029f055f396195e -> https://servicenow.azahcccs.gov/gsp?id=sc_cat_item_gsp_fraud&sys_id=2a04db39db9d76501029f055f396195e
+PASS 200 https://www.azag.gov/complaints/mfcu -> https://www.azag.gov/complaints/mfcu
+PASS 200 https://www.azdhs.gov/licensing/bbhl-facilities/index.php -> https://www.azdhs.gov/licensing/bbhl-facilities/index.php
+CHALLENGE 202 https://www.samhsa.gov/find-help/helplines -> https://www.samhsa.gov/find-help/helplines
