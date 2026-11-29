@@ -277,6 +277,7 @@ def page():
 <main id="main" tabindex="-1">
 {build_lang("es")}
 {build_lang("en")}
+<section class="panel no-print" id="mas-ayuda"><div class="es"><h2 id="mas-ayuda-h">Más ayuda</h2><p>Otras páginas gratuitas que te pueden servir.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/es-real-esta-llamada-az/">¿Es real esta llamada o anuncio?</a><a class="btn secondary" href="https://brianallengit.github.io/verifica-tu-ayuda-az/">Verifica tu ayuda</a><a class="btn secondary" href="https://brianallengit.github.io/">Ayuda en Phoenix: todas las herramientas</a></div></div><div class="en" lang="en"><h2 id="mas-ayuda-h-en">More help</h2><p>Other free pages that may help.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/es-real-esta-llamada-az/?lang=en"><span lang="en">Is this call or ad real?</span></a><a class="btn secondary" href="https://brianallengit.github.io/verifica-tu-ayuda-az/?lang=en"><span lang="en">Check your helper</span></a><a class="btn secondary" href="https://brianallengit.github.io/en/" lang="en">Help in Phoenix: all the tools</a></div></div></section>
 </main>
 <footer>
   <p class="es">Este sitio no tiene analíticas, cookies, formularios ni anuncios y no guarda nada. Estará alojado en GitHub Pages, que puede guardar registros estándar de visitas que nosotros no podemos ver. No somos parte de AHCCCS, ADHS, la Procuraduría General de Arizona ni SAMHSA. No es consejo legal ni médico. Emergencia: 911.</p>
