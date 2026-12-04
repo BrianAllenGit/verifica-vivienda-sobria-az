@@ -9,8 +9,8 @@
 - For tribal community members: the numbers on AHCCCS's Tribal Resources page (IHS, urban Indian health programs, TRBHAs).
 
 ## Key links
-- Page: https://brianallengit.github.io/verifica-vivienda-sobria-az/
-- English view: https://brianallengit.github.io/verifica-vivienda-sobria-az/?lang=en
+- Page: https://camino.earth/verifica-vivienda-sobria-az/
+- English view: https://camino.earth/verifica-vivienda-sobria-az/?lang=en
 
 ## Sources
 - AHCCCS Sober Living Fraud Response: https://azahcccs.gov/soberlivingfraud
