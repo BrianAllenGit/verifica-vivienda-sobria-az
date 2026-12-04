@@ -2,7 +2,7 @@
 
 A free, ad-free, zero-tracking, Spanish-first page (Spanish and English) for one reason to arrive: "Me ofrecieron una casa de vida sobria o un tratamiento en Arizona: ¿es seguro?" It writes no legal or medical advice. It boosts official pages: AHCCCS (Arizona's Medicaid agency), ADHS (AZ Care Check and licensing), the Arizona Attorney General, SAMHSA and FindTreatment.gov.
 
-Status: private draft. Not published. Planned address once shipped: https://brianallengit.github.io/verifica-vivienda-sobria-az/
+Status: private draft. Not published. Planned address once shipped: https://camino.earth/verifica-vivienda-sobria-az/
 
 ## What is on the page
 

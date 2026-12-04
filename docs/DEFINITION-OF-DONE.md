@@ -1,6 +1,6 @@
 # Website definition of done: evidence
 
-Run 2026-11-28, Docker only (Playwright 1.49.1, axe-core 4.10.2, Lighthouse 12.2.1). Re-run with `./tools/audit.sh` and `./tools/dod.sh`. Planned address (not live): https://brianallengit.github.io/verifica-vivienda-sobria-az/
+Run 2026-11-28, Docker only (Playwright 1.49.1, axe-core 4.10.2, Lighthouse 12.2.1). Re-run with `./tools/audit.sh` and `./tools/dod.sh`. Planned address (not live): https://camino.earth/verifica-vivienda-sobria-az/
 
 - [x] axe-core 0 violations, ES and EN, Chromium 375 and 1280, WebKit iPhone 15 (393), SE (320), Pro Max size (440) (`docs/screenshots/audit-report.txt`).
 - [x] No horizontal overflow at 320, 375, 393, 440, 768, 1280; 0 tap targets under 44px; keyboard, focus, text spacing checks pass (`docs/lighthouse/extra.txt`).

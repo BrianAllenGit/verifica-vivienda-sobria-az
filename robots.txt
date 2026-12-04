@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://brianallengit.github.io/verifica-vivienda-sobria-az/sitemap.xml
+Sitemap: https://camino.earth/verifica-vivienda-sobria-az/sitemap.xml
