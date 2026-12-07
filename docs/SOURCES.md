@@ -18,6 +18,22 @@ Each fact on the page, and the official page it comes from. Saved captures are i
 | FindTreatment.gov confidential and anonymous; 1-800-662-HELP (4357); 988 | https://findtreatment.gov/ | ft.txt |
 | AHCCCS online provider directory (updated daily) | https://azahcccs.gov/Members/ProgramsAndCoveredServices/ProviderListings/ | plist.txt |
 
+## Eviction help section (read 2026-12-06)
+
+Written in our own words. No outside organization's text is copied and no outside organization is linked. The only outbound link in this section is the official Arizona courts forms page (azcourts.gov, HTTP 200 on 2026-12-06). The earlier link to azevictionhelp.org (Arizona Bar Foundation) was removed.
+
+| Page fact | Primary source |
+|---|---|
+| 5 days after written notice to pay past-due rent and the late fee in the written lease; paying before filing reinstates the lease; after filing also attorney fees and court costs; after judgment reinstatement is only at the landlord's discretion; "days" means calendar days | A.R.S. 33-1368(B), (G): https://www.azleg.gov/ars/33/01368.htm |
+| 10-day notice (breach not fixed in 10 days); 5-day notice for health and safety breaches; second similar breach: filing 10 days after written notice; immediate notice for material and irreparable breach | A.R.S. 33-1368(A): https://www.azleg.gov/ars/33/01368.htm |
+| Summons issued the day of filing; hearing not more than 6 nor less than 3 days after the summons; served at least 2 days before; posting plus certified mail counts as received 3 days after mailing; material and irreparable breach: trial by the third day, restitution ordered 12 to 24 hours later | A.R.S. 33-1377(B), (E): https://www.azleg.gov/ars/33/01377.htm |
+| No writ of restitution until 5 calendar days after judgment | A.R.S. 12-1178(C): https://www.azleg.gov/ars/12/01178.htm |
+| Go to the court named on the Summons; in Justice Court a written answer is not required unless the judge orders it; arrive early to the hearing | Arizona Judicial Branch FAQ: https://www.azcourts.gov/legalinfohub/Legal-Info-FAQs/Legal-Info-FAQs-Landlord-Tenant-Disputes-Eviction-Actions |
+| Free legal help programs for tenants and phone numbers (Community Legal Services 1-800-852-9075, Southern Arizona Legal Aid 1-800-248-6789, DNA People's Legal Services 1-800-789-5781); "not part of the court". The court page prints the first number as "l-800-852-9075"; read as 1-800 | Arizona Judicial Branch, Eviction Actions: https://www.azcourts.gov/selfservicecenter/Eviction-Actions |
+| Link to forms (Answer, Counterclaim, instructions) | Arizona Judicial Branch, Forms and Notices: https://www.azcourts.gov/selfservicecenter/Landlord/Tenant-Disputes-Eviction-Actions/Forms-and-Notices |
+
+Left out as unverified: what happens if you do not come to the hearing, how and when to appeal, the exact contents of an answer, income limits for the legal help programs, and how a landlord must deliver each notice. Not found on the primary pages read.
+
 ## Not verified (say so)
 
 - The "moved between homes" flag has no official source. It is labeled "our addition".
